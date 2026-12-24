@@ -86,6 +86,8 @@ footer{margin-top:auto;padding-top:20px;font-size:13px;color:#ffd9d5}
 <script>
 // Hold the jump to Telegram briefly so the pixel's click event can finish sending
 document.querySelector('.join').addEventListener('click', function (e) {
+  // Sent from here, so do not also add a Subscribe rule in Meta (it would count twice)
+  if (window.fbq) fbq('track', 'Subscribe');
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
   var link = this;
