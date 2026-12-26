@@ -20,12 +20,12 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('set', 'autoConfig', false, '2655211094992063'); // no automatic SubscribedButtonClick
-fbq('init', '2655211094992063');
+fbq('set', 'autoConfig', false, '1907322986959001'); // no automatic SubscribedButtonClick
+fbq('init', '1907322986959001');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2655211094992063&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1907322986959001&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
@@ -86,8 +86,7 @@ footer{margin-top:auto;padding-top:20px;font-size:13px;color:#ffd9d5}
 <script>
 // Hold the jump to Telegram briefly so the pixel's click event can finish sending
 document.querySelector('.join').addEventListener('click', function (e) {
-  // Subscribe is sent from here. This pixel also has a Meta rule for the text "Join Telegram Channel";
-  // the button says "Join on Telegram" so that rule does not fire too and count the join twice
+  // Sent from here, so do not also add a Subscribe rule in Meta (it would count twice)
   if (window.fbq) fbq('track', 'Subscribe');
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
